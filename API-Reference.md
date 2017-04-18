@@ -20,6 +20,10 @@ Asynchronously begins a watch operation which monitors the position of the devic
 
 **options** - A [PositionOptions](http://www.w3.org/TR/geolocation-API/#position_options_interface) object
 
+#### Events
+
+* `$geolocation.position.changed` - fired when the user's position have been updated
+* `$geolocation.position.error` - fired when getting the position resulted in an error
 
 ### $geolocation.cancelWatch()
 

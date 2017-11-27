@@ -25,7 +25,7 @@ Asynchronously begins a watch operation which monitors the position of the devic
 * `$geolocation.position.changed` - fired when the user's position have been updated
 * `$geolocation.position.error` - fired when getting the position resulted in an error
 
-### $geolocation.cancelWatch()
+### $geolocation.clearWatch()
 
 Cancels the current watch operation. If there is no current watch operation this method does nothing.
 
